@@ -1,4 +1,5 @@
 // Emberwing Harvest — central tuning. Every number the game balances on lives here.
+// Harvest note: moonpetal drift keeps the ember fields glowing between waves.
 export const CONFIG = {
   canvas: { width: 960, height: 640 },
 
