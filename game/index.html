@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Emberwing Harvest</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #070510; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; }
+  canvas {
+    display: block;
+    background: #0a0716;
+    border: 2px solid #3a2a5e;
+    border-radius: 8px;
+    max-width: 96vw;
+    max-height: 96vh;
+    image-rendering: auto;
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="640"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
